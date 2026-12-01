@@ -3,6 +3,7 @@ import js from '@eslint/js'
 import nextVitals from 'eslint-config-next/core-web-vitals'
 import jsxA11y from 'eslint-plugin-jsx-a11y'
 import sonarjs from 'eslint-plugin-sonarjs'
+import prettier from 'eslint-config-prettier/flat'
 
 export default defineConfig([
   globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts']),
@@ -39,4 +40,7 @@ export default defineConfig([
       ],
     },
   },
+
+  // Must be last: turns off rules that conflict with Prettier formatting
+  prettier,
 ])
