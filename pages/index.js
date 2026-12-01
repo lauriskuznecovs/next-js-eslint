@@ -1,3 +1,5 @@
 import Example from '../components/Example'
 
-export default () => <Example />
+const Home = () => <Example />
+
+export default Home
